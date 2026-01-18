@@ -1,17 +1,12 @@
 The current MVP implimentation:
 
 
-#+BEGIN_QUOTE
 USER
 id - Primary keyusername - Unique identifier, for display
+email - For login
+password_hash - For authentication
+created_at - When account was created
 
->email - For login
-
->password_hash - For authentication
-
->created_at - When account was created
-
-#+END_QUOTE
 
 
 To be added - deleted_at, updated_at
